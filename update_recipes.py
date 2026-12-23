@@ -8,6 +8,7 @@ django.setup()
 
 from track_your_snack.models import Recipe
 
+# 100 random pasta recipes
 params = {
     "apiKey": os.environ["API_KEY"],
     "query": "pasta",
